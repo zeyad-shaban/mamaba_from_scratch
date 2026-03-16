@@ -24,6 +24,7 @@ The core insight of S4 is that a linear SSM — basically a continuous-time diff
 ## Mamba — Selective State Spaces
 
 **Paper:** [Mamba: Linear-Time Sequence Modeling with Selective State Spaces](https://arxiv.org/abs/2312.00752) — Gu, Dao (2023)
+Additionaly this github repo was used to impelment it https://github.com/state-spaces/mamba
 
 S4 is an LTI model — same dynamics applied to every token regardless of content. This means it can solve tasks that only require time-awareness (fixed-offset copying) but fails on tasks requiring content-awareness (selective copying, induction heads). Mamba's fix is simple: make B, C, and Δ functions of the input. Now the model can choose what to remember.
 
